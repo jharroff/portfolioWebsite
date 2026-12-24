@@ -4,15 +4,15 @@ import './Navbar.css'
 function Navbar() {
 
   return (
-    <div className="outerNavDiv">
+    <div className="outerNavDiv sticky top-0 z-50 bg-container">
       <div className="navbarDiv">
         <div className="nameDiv">
           <p className={"nameText"}>Joshua Harroff</p>
         </div>
         <div className="navLinksDiv">
           <ul>
-            <NavbarButton pageTitle={"Home"} link={"/"} />
-            <NavbarButton pageTitle={"Projects"} link={"/projects"} />
+            <NavbarButton pageTitle={"Home"} link={"/"} scrollTo="top"/>
+            <NavbarButton pageTitle={"Projects"} link={"/"} scrollTo={"projects"} />
             <NavbarButton pageTitle={"Resume"} link={"/resume"} />
           </ul>
         </div>

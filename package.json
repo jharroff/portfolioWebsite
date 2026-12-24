@@ -13,11 +13,13 @@
     "deploy": "gh-pages -d dist"
   },
   "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
     "@tsparticles/basic": "^4.4.0",
     "@tsparticles/react": "^4.4.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "react-router-dom": "^7.11.0",
+    "tailwindcss": "^4.3.5",
     "tsparticles": "^4.4.0"
   },
   "devDependencies": {

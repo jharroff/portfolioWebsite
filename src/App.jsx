@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import Homepage from './pages/homepage/Homepage'
+import Homepage from './/Homepage'
 import Navbar from './navbar/Navbar.jsx'
 import About from './pages/about/About'
 import Projects from './pages/projects/Projects'
