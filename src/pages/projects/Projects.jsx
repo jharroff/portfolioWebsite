@@ -1,5 +1,5 @@
 import ProjectShowcaseBox from "./ProjectShowcaseBox"
-import projects from "./projects.json";
+import projects from "../../projects.json";
 import styles from "./Projects.module.css";
 
 function Projects() {
@@ -10,7 +10,7 @@ function Projects() {
         <h1>Projects</h1>
       </div>
       <div className={styles.projectShowcaseContainer}>
-        {projects.map((p, index) => (
+        {Object.values(projects).map((p, index) => (
           <ProjectShowcaseBox data={p} index={index}/>
         ))}
       </div>

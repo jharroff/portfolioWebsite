@@ -6,9 +6,8 @@
 }
 .navbarDiv{
     padding: .5em 0em;
-    background-color:var(--container-background-color);
     display:flex;
-    width:810px;
+    width:54rem;
 }
 .socialIcon{
     height:2em;
